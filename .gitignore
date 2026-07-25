@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+default_of_credit_card_clients.csv
+final_results.pkl
+fig_*.png
+.idea
+.obsidian
+_synthetic_probe.csv
+Notes.md
+final_DONE

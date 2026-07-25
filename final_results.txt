@@ -1,0 +1,20 @@
+Tuning logistic regression...
+Tuning XGBoost...
+Tuning MLP...
+  Logistic Regression: best={'clf__C': 0.03}  CV PR-AUC=0.5029  test PR-AUC=0.5040  t*=0.520
+  XGBoost: best={'clf__learning_rate': 0.03, 'clf__max_depth': 4, 'clf__n_estimators': 300}  CV PR-AUC=0.5623  test PR-AUC=0.5655  t*=0.440
+  MLP: best={'clf__dropout': 0.2, 'clf__hidden_layers': (128, 64), 'clf__lr': 0.003}  CV PR-AUC=0.5452  test PR-AUC=0.5364  t*=0.420
+
+======================================================================
+FINAL COMPARISON @ cost-optimal threshold (sorted by PR-AUC)
+======================================================================
+                     pr_auc  roc_auc  area_ratio   brier  precision  recall      f1  accuracy  threshold
+XGBoost              0.5655   0.7807      0.5615  0.1788     0.4138  0.7016  0.5205    0.7142       0.44
+MLP                  0.5364   0.7730      0.5459  0.1839     0.3804  0.7287  0.4999    0.6775       0.42
+Logistic Regression  0.5040   0.7168      0.4337  0.2086     0.4097  0.6104  0.4903    0.7193       0.52
+
+@ default 0.5 threshold:
+                     pr_auc  roc_auc  area_ratio   brier  precision  recall      f1  accuracy  threshold
+XGBoost              0.5655   0.7807      0.5615  0.1788     0.4595  0.6292  0.5312    0.7543        0.5
+MLP                  0.5364   0.7730      0.5459  0.1839     0.4573  0.6059  0.5212    0.7538        0.5
+Logistic Regression  0.5040   0.7168      0.4337  0.2086     0.3701  0.6526  0.4723    0.6775        0.5
