@@ -19,7 +19,7 @@ pip install -r requirements.txt
 |------|---------|----------|
 | 1 | `python data.py` | load + clean + diagnostic report + self-tests |
 | 2 | `python preprocess.py` | preprocessing self-tests |
-| 3 | `python evaluate.py` | evaluation-harness smoke test + figures |
+| 3 | `python evaluate.py` | evaluation-harness smoke test |
 | 4 | `python models.py` | LR + XGBoost baseline comparison |
 | 5 | `python tune.py` | grid search on shared folds |
 | 6 | `python final_compare.py` | tuned three-way comparison + `final_results.pkl` |
